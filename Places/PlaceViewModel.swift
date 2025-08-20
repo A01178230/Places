@@ -8,6 +8,7 @@
 import Foundation
 
 @Observable
+@MainActor
 class PlaceViewModel {
     
     var arrPlaces = [Place]()
@@ -55,4 +56,25 @@ class PlaceViewModel {
     }
     
     
+}
+
+@MainActor
+func loadAPI(into viewModel: PlaceViewModel) async throws {
+    //1. URL
+    guard let url = URL(string: "https://tec-actions-test-production.up.railway.app/places") else {
+        print("Invalid URL")
+        return
+    }
+    //2.URLRequest
+    let urlRequest = URLRequest(url: url)
+    //3. URL Call
+    let (data, response) = try await URLSession.shared.data(for: urlRequest)
+    guard (response as? HTTPURLResponse)?.statusCode == 200 else{
+        print("error")
+        return
+    }
+    //4. Decode
+    let results = try JSONDecoder().decode([Place].self, from: data)
+    //5. Update Place Array
+    viewModel.arrPlaces = results
 }
