@@ -25,9 +25,11 @@ struct ContentView: View {
                             PlaceDetailView(place: item)
                         } label: {
                             PlaceRowView(place: item)
+                            
                         }
 
                     }
+                    
                 }
             }
             .padding()

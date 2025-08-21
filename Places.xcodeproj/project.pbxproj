@@ -6,8 +6,19 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		E5B470E92E579B1E00078D1B /* ApodListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5B470E52E5798AF00078D1B /* ApodListView.swift */; };
+		E5B470EA2E579C1500078D1B /* Photo.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5B470E82E5798D200078D1B /* Photo.swift */; };
+		E5B470EB2E579C1900078D1B /* NasaService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5B470E72E5798C500078D1B /* NasaService.swift */; };
+		E5B470EC2E579C1E00078D1B /* PhotoViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5B470E62E5798BC00078D1B /* PhotoViewModel.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		465073C22E534ADB0024B475 /* Places.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Places.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E5B470E52E5798AF00078D1B /* ApodListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApodListView.swift; sourceTree = "<group>"; };
+		E5B470E62E5798BC00078D1B /* PhotoViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoViewModel.swift; sourceTree = "<group>"; };
+		E5B470E72E5798C500078D1B /* NasaService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NasaService.swift; sourceTree = "<group>"; };
+		E5B470E82E5798D200078D1B /* Photo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Photo.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -32,6 +43,7 @@
 		465073B92E534ADB0024B475 = {
 			isa = PBXGroup;
 			children = (
+				E5B470E42E57988400078D1B /* NASA */,
 				465073C42E534ADB0024B475 /* Places */,
 				465073C32E534ADB0024B475 /* Products */,
 			);
@@ -43,6 +55,17 @@
 				465073C22E534ADB0024B475 /* Places.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		E5B470E42E57988400078D1B /* NASA */ = {
+			isa = PBXGroup;
+			children = (
+				E5B470E82E5798D200078D1B /* Photo.swift */,
+				E5B470E72E5798C500078D1B /* NasaService.swift */,
+				E5B470E62E5798BC00078D1B /* PhotoViewModel.swift */,
+				E5B470E52E5798AF00078D1B /* ApodListView.swift */,
+			);
+			path = NASA;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -119,6 +142,10 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				E5B470EA2E579C1500078D1B /* Photo.swift in Sources */,
+				E5B470E92E579B1E00078D1B /* ApodListView.swift in Sources */,
+				E5B470EB2E579C1900078D1B /* NasaService.swift in Sources */,
+				E5B470EC2E579C1E00078D1B /* PhotoViewModel.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
